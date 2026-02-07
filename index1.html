@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodSite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-10 py-4 flex items-center justify-between">
+    <div class="text-orange-500 font-bold text-xl flex items-center gap-2">
+      🍔 FoodSite
+    </div>
+
+    <div class="hidden md:flex items-center gap-2 text-sm text-gray-600">
+      Deliver to:
+      <span class="font-medium text-black">📍 Siem Reap, Cambodia</span>
+    </div>
+
+    <div class="flex items-center gap-4">
+  <!-- Search input wrapper -->
+  <div class="relative">
+    <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+      🔍
+    </span>
+    <input
+      type="text"
+      placeholder="Search Food"
+      class="w-64 pl-10 pr-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+    />
+  </div>
+
+  <!-- Login button -->
+  <button class="border border-orange-500 text-orange-500 px-4 py-2 rounded-lg text-sm font-medium">
+    Login
+  </button>
+</div>
+
+
+  </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="bg-gradient-to-r from-yellow-400 to-yellow-500 py-24 md:py-32">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 max-w-7xl mx-auto px-10 items-center gap-12">
+
+  
+    <div>
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">
+        Are you starving?
+      </h1>
+
+      <p class="text-white/90 mb-8 max-w-md">
+        Within a few clicks, find meals that are accessible near you
+      </p>
+
+      <div class="bg-white rounded-xl p-4 shadow-lg max-w-xl">
+        <div class="flex gap-6 mb-4">
+          <button class="flex items-center gap-1 text-orange-500 font-medium">
+            🚴 Delivery
+          </button>
+          <button class="flex items-center gap-1 text-gray-400">
+            🛍 Pickup
+          </button>
+        </div>
+
+        <div class="flex gap-3">
+          <input
+            type="text"
+            placeholder="Enter Your Address"
+            class="flex-1 border rounded-lg px-4 py-3 text-sm focus:outline-none"
+          />
+          <button class="bg-orange-500 text-white px-6 py-3 rounded-lg font-medium text-sm">
+            🔍 Find Food
+          </button>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="flex justify-center">
+      <img
+        src="image/food.png"
+        class="w-[380px] h-[380px] md:w-[480px] md:h-[480px] rounded-full object-cover shadow-2xl"
+        alt="Food Bowl"
+      />
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= DEALS SECTION ================= -->
+<section class="max-w-7xl mx-auto px-10 py-20 bg-gray-50">
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+  
+    <div class="bg-white rounded-xl overflow-hidden shadow">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="h-48 w-full object-cover">
+        <span class="absolute bottom-2 left-2 bg-orange-500 text-white font-bold px-3 py-1 rounded">
+          15% off
+        </span>
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Greys Vage</h3>
+        <p class="text-orange-500 text-sm mt-1">6 Days Remaining</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl overflow-hidden shadow">
+      <div class="relative">
+        <img src="https://walkaboutmonkey.com/wp-content/uploads/2019/02/Prahok-Ktiss2-optimized.jpg" class="h-48 w-full object-cover">
+        <span class="absolute bottom-2 left-2 bg-orange-500 text-white font-bold px-3 py-1 rounded">
+          10% off
+        </span>
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Greys Vage</h3>
+        <p class="text-orange-500 text-sm mt-1">6 Days Remaining</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl overflow-hidden shadow">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" class="h-48 w-full object-cover">
+        <span class="absolute bottom-2 left-2 bg-orange-500 text-white font-bold px-3 py-1 rounded">
+          25% off
+        </span>
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Greys Vage</h3>
+        <p class="text-orange-500 text-sm mt-1">7 Days Remaining</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl overflow-hidden shadow">
+      <div class="relative">
+        <img src="https://cdn.sanity.io/images/nxpteyfv/goguides/4696ab2e1e99fae3838296ffb6e3c99e62e3b98e-1600x1066.jpg" class="h-48 w-full object-cover">
+        <span class="absolute bottom-2 left-2 bg-orange-500 text-white font-bold px-3 py-1 rounded">
+          20% off
+        </span>
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Greys Vage</h3>
+        <p class="text-orange-500 text-sm mt-1">8 Days Remaining</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
